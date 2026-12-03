@@ -1380,7 +1380,7 @@
     <div class="container">
       <div class="section-header reveal">
         <span class="badge-tag" style="border-color:var(--accent-gold);color:var(--accent-gold);"><i class="fas fa-birthday-cake"></i> ANIVERSARIANTES</span>
-        <h2 class="section-title" style="color:var(--accent-gold);">Aniversariantes do Mês</h2>
+        <h2 class="section-title" id="aniversariantes-titulo" style="color:var(--accent-gold);">Aniversariantes do Mês</h2>
         <p class="section-desc">Homenagem aos alunos e membros do ecossistema Cabapuã que fazem aniversário neste mês.</p>
       </div>
       <div class="aniversariantes-grid" id="aniversariantes-grid">
@@ -1616,6 +1616,11 @@
             var hoje = new Date();
             var mesAtual = hoje.getMonth() + 1;
             var mesAtualStr = (mesAtual < 10 ? '0' : '') + mesAtual;
+            // Destaque para dezembro
+            var tituloEl = document.getElementById('aniversariantes-titulo');
+            if (tituloEl && mesAtual === 12) {
+              tituloEl.innerHTML = '🎄 Aniversariantes de Dezembro 🎉';
+            }
             var doMes = [];
 
             alunos.forEach(function(a, idx) {
