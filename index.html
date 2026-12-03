@@ -429,35 +429,69 @@
     }
 
     /* ===== HERO MEDIA (foto + video lado a lado) ===== */
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.15fr;
+      gap: 40px;
+      align-items: center;
+      position: relative;
+      z-index: 1;
+      text-align: left;
+    }
+    .hero-content { text-align: left; }
+    .hero-content .hero-logo { margin-left: 0; }
+    .hero-content .hero-subtitle { margin-left: 0; margin-right: 0; max-width: 540px; }
+    .hero-content .trust-badges { justify-content: flex-start; }
+    .hero-content .hero-bridge { margin-left: 0; margin-right: 0; text-align: left; }
+    .hero-content .hero-cta { justify-content: flex-start; }
     .cabapua-hero-midia {
       display: grid;
-      grid-template-columns: 1.25fr 0.75fr;
-      gap: 20px;
+      grid-template-columns: 1.35fr 0.65fr;
+      gap: 16px;
       align-items: stretch;
-      max-width: 900px;
-      margin: 40px auto 0;
     }
     .cabapua-midia-card {
       margin: 0;
       border-radius: 10px;
       overflow: hidden;
-      border: 1px solid var(--border-subtle);
-      border-top: 4px solid var(--accent-red);
+      border: 1px solid #1e3a8a;
+      border-top: 4px solid #c8102e;
       background-color: #0d1320;
       box-shadow: 0 12px 28px rgba(0, 0, 0, 0.55);
     }
     .cabapua-midia-card img,
     .cabapua-midia-card video {
       width: 100%;
-      height: 360px;
+      height: 380px;
       object-fit: cover;
       object-position: center top;
       display: block;
     }
     @media (max-width: 900px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+      .hero-content { text-align: center; }
+      .hero-content .hero-logo { margin-left: auto; margin-right: auto; }
+      .hero-content .hero-subtitle { margin-left: auto; margin-right: auto; }
+      .hero-content .trust-badges { justify-content: center; }
+      .hero-content .hero-bridge { text-align: center; }
+      .hero-content .hero-cta { justify-content: center; }
+      .cabapua-hero-midia {
+        grid-template-columns: 1.25fr 0.75fr;
+        max-width: 600px;
+        margin: 0 auto;
+      }
+      .cabapua-midia-card img,
+      .cabapua-midia-card video {
+        height: 300px;
+      }
+    }
+    @media (max-width: 600px) {
       .cabapua-hero-midia {
         grid-template-columns: 1fr;
-        max-width: 500px;
+        max-width: 400px;
       }
       .cabapua-midia-card img,
       .cabapua-midia-card video {
@@ -1203,32 +1237,32 @@
     </div>
     <div class="hero-pattern"></div>
     <div class="hero-overlay"></div>
-    <div class="container">
-      <img src="logo-ctm-cabapua.jpg" alt="C.T.M. Cabapuã Brasil" class="hero-logo" />
-      <div class="hero-badge">GUARULHOS • C.T.M. CABAPUÃ BRASIL</div>
-      <h1>
-        Artes Marciais,<br />
-        <span class="highlight-red">Saúde Integrativa</span><br />
-        <span class="highlight-gold">e Vestuário</span> de Alta Performance<br />
-        em um Só Lugar.
-      </h1>
-      <p class="hero-subtitle">
-        Treinamento artesanal sob o método do <strong>Mestre Célio D'Lua</strong>. Turmas presenciais, Aulas Particulares VIP e atendimento na Clínica Selene. Aceitamos <strong>TotalPass</strong> e <strong>Wellhub</strong>.
-      </p>
-      <div class="trust-badges">
-        <span class="trust-badge"><i class="fas fa-check-circle"></i> TotalPass</span>
-        <span class="trust-badge"><i class="fas fa-check-circle"></i> Wellhub</span>
-        <span class="trust-badge"><i class="fas fa-shield-alt"></i> Ambiente Seguro</span>
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <img src="logo-ctm-cabapua.jpg" alt="C.T.M. Cabapuã Brasil" class="hero-logo" />
+        <div class="hero-badge">GUARULHOS • C.T.M. CABAPUÃ BRASIL</div>
+        <h1>
+          Artes Marciais,<br />
+          <span class="highlight-red">Saúde Integrativa</span><br />
+          <span class="highlight-gold">e Vestuário</span> de Alta Performance<br />
+          em um Só Lugar.
+        </h1>
+        <p class="hero-subtitle">
+          Treinamento artesanal sob o método do <strong>Mestre Célio D'Lua</strong>. Turmas presenciais, Aulas Particulares VIP e atendimento na Clínica Selene. Aceitamos <strong>TotalPass</strong> e <strong>Wellhub</strong>.
+        </p>
+        <div class="trust-badges">
+          <span class="trust-badge"><i class="fas fa-check-circle"></i> TotalPass</span>
+          <span class="trust-badge"><i class="fas fa-check-circle"></i> Wellhub</span>
+          <span class="trust-badge"><i class="fas fa-shield-alt"></i> Ambiente Seguro</span>
+        </div>
+        <div class="hero-bridge">
+          <p><strong>Três marcas fortes. Um ecossistema completo.</strong><br />Seja para treinar uma arte marcial, cuidar do corpo e da mente, ou vestir a paixão pela luta - nossas portas estão abertas para alunos da academia e para toda a comunidade.</p>
+        </div>
+        <div class="hero-cta">
+          <a href="#cabapua" class="btn btn-primary"><i class="fas fa-dumbbell"></i> Sou Aluno TotalPass / Wellhub — Ver Horários</a>
+          <a href="#selene" class="btn btn-outline"><i class="fas fa-brain"></i> Clínica Selene — Agendar Avaliação Terapêutica</a>
+        </div>
       </div>
-      <div class="hero-bridge">
-        <p><strong>Três marcas fortes. Um ecossistema completo.</strong><br />Seja para treinar uma arte marcial, cuidar do corpo e da mente, ou vestir a paixão pela luta — nossas portas estão abertas para alunos da academia e para toda a comunidade.</p>
-      </div>
-      <div class="hero-cta">
-        <a href="#cabapua" class="btn btn-primary"><i class="fas fa-dumbbell"></i> Sou Aluno TotalPass / Wellhub - Ver Horários</a>
-        <a href="#selene" class="btn btn-outline"><i class="fas fa-brain"></i> Clínica Selene - Agendar Avaliação Terapêutica</a>
-      </div>
-
-      <!-- FOTO + VÍDEO LADO A LADO -->
       <div class="cabapua-hero-midia">
         <figure class="cabapua-midia-card">
           <img src="img/perfil-principal.jpeg" alt="Retrato profissional Mestre Célio D'Lua" />
@@ -1243,6 +1277,8 @@
       <div class="line"></div>
     </div>
   </section>
+
+
 
   <!-- ============ SEÇÃO 1: CABAPUÃ ============ -->
   <section id="cabapua">
