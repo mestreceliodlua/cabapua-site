@@ -428,6 +428,43 @@
       flex-wrap: wrap;
     }
 
+    /* ===== HERO MEDIA (foto + video lado a lado) ===== */
+    .cabapua-hero-midia {
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 20px;
+      align-items: stretch;
+      max-width: 900px;
+      margin: 40px auto 0;
+    }
+    .cabapua-midia-card {
+      margin: 0;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid var(--border-subtle);
+      border-top: 4px solid var(--accent-red);
+      background-color: #0d1320;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.55);
+    }
+    .cabapua-midia-card img,
+    .cabapua-midia-card video {
+      width: 100%;
+      height: 360px;
+      object-fit: cover;
+      object-position: center top;
+      display: block;
+    }
+    @media (max-width: 900px) {
+      .cabapua-hero-midia {
+        grid-template-columns: 1fr;
+        max-width: 500px;
+      }
+      .cabapua-midia-card img,
+      .cabapua-midia-card video {
+        height: 320px;
+      }
+    }
+
     .scroll-indicator {
       position: absolute;
       bottom: 32px;
@@ -1187,8 +1224,18 @@
         <p><strong>Três marcas fortes. Um ecossistema completo.</strong><br />Seja para treinar uma arte marcial, cuidar do corpo e da mente, ou vestir a paixão pela luta — nossas portas estão abertas para alunos da academia e para toda a comunidade.</p>
       </div>
       <div class="hero-cta">
-        <a href="#cabapua" class="btn btn-primary"><i class="fas fa-dumbbell"></i> Sou Aluno TotalPass / Wellhub — Ver Horários</a>
-        <a href="#selene" class="btn btn-outline"><i class="fas fa-brain"></i> Clínica Selene — Agendar Avaliação Terapêutica</a>
+        <a href="#cabapua" class="btn btn-primary"><i class="fas fa-dumbbell"></i> Sou Aluno TotalPass / Wellhub - Ver Horários</a>
+        <a href="#selene" class="btn btn-outline"><i class="fas fa-brain"></i> Clínica Selene - Agendar Avaliação Terapêutica</a>
+      </div>
+
+      <!-- FOTO + VÍDEO LADO A LADO -->
+      <div class="cabapua-hero-midia">
+        <figure class="cabapua-midia-card">
+          <img src="img/perfil-principal.jpeg" alt="Retrato profissional Mestre Célio D'Lua" />
+        </figure>
+        <figure class="cabapua-midia-card">
+          <video src="img/animacao-perfil.mp4" autoplay loop muted playsinline aria-label="Vídeo curto do Mestre Célio D'Lua"></video>
+        </figure>
       </div>
     </div>
     <div class="scroll-indicator">
