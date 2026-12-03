@@ -1202,6 +1202,160 @@
         justify-content: center;
       }
     }
+  
+    /* ===== CARTAZ INSTITUCIONAL ===== */
+    .cabapua-cartaz-secao {
+      background-color: #07090f;
+      padding: 36px 20px;
+      font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    }
+    .cabapua-cartaz-box {
+      max-width: 960px;
+      margin: 0 auto;
+      background: linear-gradient(135deg, #0b1933 0%, #111827 65%, #19090e 100%);
+      border: 1px solid #1e3a8a;
+      border-top: 4px solid #c8102e;
+      border-radius: 10px;
+      padding: 32px 24px;
+      text-align: center;
+      color: #ffffff;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.5);
+    }
+    .cabapua-cartaz-rotulo {
+      display: inline-block;
+      background-color: #c8102e;
+      color: #ffffff;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      padding: 6px 14px;
+      border-radius: 4px;
+      margin-bottom: 14px;
+    }
+    .cabapua-cartaz-mestre {
+      margin: 0 0 6px;
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: #dbeafe;
+      letter-spacing: 0.5px;
+    }
+    .cabapua-cartaz-titulo {
+      margin: 0 0 14px;
+      font-size: 2rem;
+      font-weight: 800;
+      color: #ffffff;
+    }
+    .cabapua-cartaz-texto {
+      max-width: 740px;
+      margin: 0 auto;
+      font-size: 1.05rem;
+      line-height: 1.6;
+      color: #f1f5f9;
+    }
+    @media (max-width: 600px) {
+      .cabapua-cartaz-titulo { font-size: 1.55rem; }
+      .cabapua-cartaz-texto { font-size: 0.98rem; }
+    }
+
+    /* ===== FAQ ===== */
+    .cabapua-faq-secao {
+      background-color: #090c12;
+      color: #ffffff;
+      padding: 56px 20px;
+      font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    }
+    .cabapua-faq-container {
+      max-width: 920px;
+      margin: 0 auto;
+    }
+    .cabapua-faq-header {
+      text-align: center;
+      margin-bottom: 32px;
+    }
+    .cabapua-faq-selo {
+      display: inline-block;
+      background-color: #c8102e;
+      color: #ffffff;
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 1.4px;
+      padding: 6px 12px;
+      border-radius: 4px;
+      margin-bottom: 10px;
+    }
+    .cabapua-faq-header h2 {
+      font-size: 1.95rem;
+      color: #ffffff;
+      margin: 0 0 10px;
+    }
+    .cabapua-faq-header p {
+      color: #cbd5e1;
+      font-size: 1rem;
+      margin: 0;
+    }
+    .cabapua-faq-lista {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .cabapua-faq-item {
+      background-color: #111827;
+      border: 1px solid #1e3a8a;
+      border-left: 4px solid #c8102e;
+      border-radius: 8px;
+      overflow: hidden;
+    }
+    .cabapua-faq-item summary {
+      list-style: none;
+      cursor: pointer;
+      padding: 18px 20px;
+      font-weight: 700;
+      font-size: 1.02rem;
+      color: #ffffff;
+      background-color: #0d1629;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    .cabapua-faq-item summary::-webkit-details-marker {
+      display: none;
+    }
+    .cabapua-faq-item summary::after {
+      content: "+";
+      color: #ef4444;
+      font-size: 1.35rem;
+      font-weight: 700;
+      line-height: 1;
+    }
+    .cabapua-faq-item[open] summary::after {
+      content: "−";
+    }
+    .cabapua-faq-resposta {
+      padding: 16px 20px 18px;
+      color: #e2e8f0;
+      font-size: 0.96rem;
+      line-height: 1.6;
+      border-top: 1px solid rgba(30, 58, 138, 0.45);
+    }
+    .cabapua-faq-resposta p { margin: 0; }
+    .cabapua-faq-rodape {
+      text-align: center;
+      margin-top: 28px;
+    }
+    .cabapua-faq-btn {
+      display: inline-block;
+      background-color: #c8102e;
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 700;
+      padding: 13px 22px;
+      border-radius: 6px;
+      transition: background-color 0.2s ease;
+    }
+    .cabapua-faq-btn:hover { background-color: #a30c24; }
+
   </style>
   <link rel="stylesheet" href="https://sibforms.com/forms/end-form/build/sib-styles.css">
 </head>
@@ -1278,9 +1432,20 @@
     </div>
   </section>
 
+  <!-- CARTAZ INSTITUCIONAL -->
+  <section class="cabapua-cartaz-secao" aria-label="Cartaz Institucional C.T.M. Cabapuã">
+    <div class="cabapua-cartaz-box">
+      <span class="cabapua-cartaz-rotulo">Treinos C.T.M. Cabapuã - Artes Marciais</span>
+      <p class="cabapua-cartaz-mestre">Mestre Célio D'Lua</p>
+      <h2 class="cabapua-cartaz-titulo">C.T.M. Cabapuã — Desde 2018</h2>
+      <p class="cabapua-cartaz-texto">
+        Desde 2018 formando praticantes, promovendo disciplina e oferecendo o mais alto nível de ensino em artes marciais em Guarulhos.
+      </p>
+    </div>
+  </section>
 
 
-  <!-- ============ SEÇÃO 1: CABAPUÃ ============ -->
+<!-- ============ SEÇÃO 1: CABAPUÃ ============ -->
   <section id="cabapua">
     <div class="container">
       <div class="section-header reveal">
@@ -1475,6 +1640,61 @@
   </section>
 
   <!-- ============ FOOTER ============ -->
+
+  <!-- SEÇÃO FAQ PRÁTICO - CTM CABAPUÃ BRASIL -->
+  <section class="cabapua-faq-secao" id="faq" aria-label="Perguntas Frequentes">
+    <div class="cabapua-faq-container">
+      <header class="cabapua-faq-header">
+        <span class="cabapua-faq-selo">DÚVIDAS FREQUENTES</span>
+        <h2>Perguntas Práticas Antes de Começar</h2>
+        <p>Informações essenciais sobre início nos treinos, vestimenta e convênios no CTM Cabapuã Brasil.</p>
+      </header>
+
+      <div class="cabapua-faq-lista">
+        <details class="cabapua-faq-item" open>
+          <summary>Posso começar sem ter nenhuma experiência prévia em artes marciais?</summary>
+          <div class="cabapua-faq-resposta">
+            <p>Sim. As turmas são estruturadas para acolher tanto quem está começando do zero quanto alunos em evolução contínua, respeitando o ritmo individual, o condicionamento físico e a segurança de cada praticante.</p>
+          </div>
+        </details>
+
+        <details class="cabapua-faq-item">
+          <summary>Como funciona o acesso por convênios como TotalPass e Wellhub?</summary>
+          <div class="cabapua-faq-resposta">
+            <p>Aceitamos check-in por convênios parceiros como <strong>TotalPass</strong> e <strong>Wellhub</strong>, de acordo com as regras do seu plano e a disponibilidade das turmas. Recomendamos falar com a equipe pelo WhatsApp antes de ir para confirmar horários, realizar seu cadastro inicial e validar o check-in no dia do treino.</p>
+          </div>
+        </details>
+
+        <details class="cabapua-faq-item">
+          <summary>Vocês oferecem aula experimental gratuita?</summary>
+          <div class="cabapua-faq-resposta">
+            <p>Não trabalhamos com aula experimental gratuita. Para manter a organização das turmas, a segurança no tatame e a integração correta com os convênios de bem-estar, o acesso às aulas acontece mediante matrícula regular ou check-in ativo pelos convênios aceitos.</p>
+          </div>
+        </details>
+
+        <details class="cabapua-faq-item">
+          <summary>Qual vestimenta devo usar nos primeiros treinos?</summary>
+          <div class="cabapua-faq-resposta">
+            <p>Para começar, use roupa esportiva leve e confortável que permita mobilidade (camiseta e calça de malha, bermuda ou legging sem zíperes ou botões metálicos) e leve garrafa de água e toalha. Em modalidades específicas como Jiu-Jitsu ou Capoeira, a equipe orienta sobre kimono, uniforme ou vestimenta adequada conforme sua evolução.</p>
+          </div>
+        </details>
+
+        <details class="cabapua-faq-item">
+          <summary>Como faço para agendar matrícula ou tirar dúvidas sobre horários?</summary>
+          <div class="cabapua-faq-resposta">
+            <p>O atendimento é feito de forma direta pelo WhatsApp oficial do <strong>CTM Cabapuã Brasil</strong>, na Rua Mário de Jesus Rodrigues, 38, em Guarulhos. Por lá você consulta as modalidades disponíveis, dias e horários e conclui sua matrícula com orientação da equipe.</p>
+          </div>
+        </details>
+      </div>
+
+      <div class="cabapua-faq-rodape">
+        <a href="https://wa.me/5511965962262?text=Ol%C3%A1!%20Gostaria%20de%20consultar%20hor%C3%A1rios%20e%20informa%C3%A7%C3%B5es%20para%20matr%C3%ADcula%20no%20CTM%20Cabapu%C3%A3%20Brasil." target="_blank" rel="noopener noreferrer" class="cabapua-faq-btn">
+          Consultar Horários e Matrícula no WhatsApp
+        </a>
+      </div>
+    </div>
+  </section>
+
   <footer id="contato">
     <div class="container">
       <div class="footer-grid">
