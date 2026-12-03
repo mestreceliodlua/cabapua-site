@@ -102,6 +102,160 @@
       .homenagem-texto h2 { font-size: 30px; }
       .homenagem-cartaz { max-width: 320px; }
     }
+  
+    /* ===== SEÇÃO DE COMUNICADOS DEZEMBRO 2026 ===== */
+    .cabapua-eventos-destaque {
+      background-color: #0b0d12;
+      color: #ffffff;
+      padding: 60px 20px;
+      font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    }
+    .cabapua-container {
+      max-width: 1140px;
+      margin: 0 auto;
+    }
+    .cabapua-eventos-header {
+      text-align: center;
+      margin-bottom: 45px;
+    }
+    .cabapua-badge {
+      display: inline-block;
+      background-color: #c8102e;
+      color: #ffffff;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      padding: 6px 14px;
+      border-radius: 4px;
+      margin-bottom: 12px;
+    }
+    .cabapua-eventos-header h2 {
+      font-size: 2.1rem;
+      color: #ffffff;
+      margin: 0 0 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+    .cabapua-eventos-header p {
+      color: #cbd5e1;
+      font-size: 1.05rem;
+      margin: 0;
+    }
+    .cabapua-eventos-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 32px;
+      align-items: stretch;
+    }
+    .cabapua-card-evento {
+      background-color: #111827;
+      border: 1px solid #1e3a8a;
+      border-top: 4px solid #c8102e;
+      border-radius: 10px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+    .cabapua-card-evento:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 14px 30px rgba(200, 16, 46, 0.2);
+    }
+    .cabapua-card-imagem {
+      position: relative;
+      width: 100%;
+      background-color: #000000;
+    }
+    .cabapua-card-imagem img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    .cabapua-tag-data {
+      position: absolute;
+      top: 14px;
+      right: 14px;
+      background-color: #c8102e;
+      color: #ffffff;
+      font-weight: 800;
+      font-size: 0.85rem;
+      padding: 6px 12px;
+      border-radius: 4px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.6);
+    }
+    .cabapua-tag-data.tag-recesso {
+      background-color: #0f294a;
+      border: 1px solid #ffffff;
+    }
+    .cabapua-card-conteudo {
+      padding: 26px;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+    }
+    .cabapua-categoria {
+      color: #f87171;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 1px;
+      margin-bottom: 8px;
+    }
+    .cabapua-card-conteudo h3 {
+      font-size: 1.35rem;
+      color: #ffffff;
+      margin: 0 0 16px;
+      line-height: 1.3;
+    }
+    .cabapua-info-lista {
+      list-style: none;
+      padding: 14px;
+      margin: 0 0 18px;
+      background-color: #0a1428;
+      border-left: 3px solid #1d4ed8;
+      border-radius: 4px;
+      font-size: 0.92rem;
+      color: #e2e8f0;
+    }
+    .cabapua-info-lista li {
+      margin-bottom: 6px;
+    }
+    .cabapua-info-lista li:last-child {
+      margin-bottom: 0;
+    }
+    .cabapua-descricao {
+      color: #cbd5e1;
+      font-size: 0.96rem;
+      line-height: 1.6;
+      margin: 0 0 24px;
+      flex-grow: 1;
+    }
+    .cabapua-btn-evento {
+      display: inline-block;
+      text-align: center;
+      background-color: #c8102e;
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.95rem;
+      padding: 13px 20px;
+      border-radius: 6px;
+      transition: background-color 0.2s ease;
+    }
+    .cabapua-btn-evento:hover {
+      background-color: #a00d24;
+    }
+    .cabapua-btn-evento.btn-secundario {
+      background-color: #0f294a;
+      border: 1px solid #2563eb;
+    }
+    .cabapua-btn-evento.btn-secundario:hover {
+      background-color: #173b69;
+    }
+    @media (max-width: 768px) {
+      .cabapua-eventos-header h2 { font-size: 1.6rem; }
+    }
+
   </style>
   <link rel="stylesheet" href="https://sibforms.com/forms/end-form/build/sib-styles.css">
 </head>
@@ -185,6 +339,63 @@
           </ul>
         </div>
         <a id="featured-action-btn" href="https://www.youtube.com/@cabapuabrasil" target="_blank" rel="noopener noreferrer" aria-label="Ver cobertura da graduação de Muay Thai no canal do YouTube" class="btn-whatsapp-featured" style="background:transparent;border:2px solid #22c55e;color:#22c55e;box-shadow:none;">Ver Cobertura Completa 📸</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEÇÃO: COMUNICADOS DEZEMBRO 2026 -->
+  <section class="cabapua-eventos-destaque" aria-label="Próximos Eventos e Comunicados">
+    <div class="cabapua-container">
+      <header class="cabapua-eventos-header">
+        <span class="cabapua-badge">AGENDA OFICIAL • DEZEMBRO 2026</span>
+        <h2>Próximos Eventos e Comunicados</h2>
+        <p>Confira as datas oficiais de encerramento das atividades de 2026 e retorno em 2027.</p>
+      </header>
+
+      <div class="cabapua-eventos-grid">
+        <article class="cabapua-card-evento">
+          <div class="cabapua-card-imagem">
+            <img src="img/graduacao-jiu-jitsu-2026.jpeg" alt="Cartaz Graduação de Jiu-Jitsu - Equipe Marivan Jiu-Jitsu e Equipe Cabapuã Team - 16/12/2026 às 20h30" loading="lazy">
+            <span class="cabapua-tag-data">16 DEZ • 20H30</span>
+          </div>
+          <div class="cabapua-card-conteudo">
+            <span class="cabapua-categoria">ARTE SUAVE • GRADUAÇÃO</span>
+            <h3>Graduação de Jiu-Jitsu — Equipe Marivan &amp; Cabapuã Team</h3>
+            <ul class="cabapua-info-lista">
+              <li><strong>Data:</strong> Quarta-feira, 16 de dezembro de 2026</li>
+              <li><strong>Horário:</strong> 20h30</li>
+              <li><strong>Local:</strong> CTM Cabapuã Brasil — Rua Mário de Jesus Rodrigues, 38, Guarulhos/SP</li>
+            </ul>
+            <p class="cabapua-descricao">
+              Cerimônia oficial de troca de faixas e graus reunindo a <strong>Equipe Marivan Jiu-Jitsu</strong> e a <strong>Equipe Cabapuã Team</strong>. Um momento de disciplina, respeito, superação e união no tatame.
+            </p>
+            <a href="https://wa.me/5511965962262?text=Ol%C3%A1!%20Gostaria%20de%20mais%20informa%C3%A7%C3%B5es%20sobre%20a%20Gradua%C3%A7%C3%A3o%20de%20Jiu-Jitsu%20no%20dia%2016/12." target="_blank" rel="noopener noreferrer" class="cabapua-btn-evento">
+              Confirmar Presença / Informações
+            </a>
+          </div>
+        </article>
+
+        <article class="cabapua-card-evento cabapua-card-aviso">
+          <div class="cabapua-card-imagem">
+            <img src="img/recesso-fim-de-ano-2026.jpeg" alt="Aviso de Recesso de Fim de Ano - CTM Cabapuã Brasil e Clínica Selene de Terapias - 20/12 a 04/01" loading="lazy">
+            <span class="cabapua-tag-data tag-recesso">20/12 A 04/01</span>
+          </div>
+          <div class="cabapua-card-conteudo">
+            <span class="cabapua-categoria">COMUNICADO OFICIAL</span>
+            <h3>Recesso de Fim de Ano — CTM Cabapuã Brasil &amp; Clínica Selene</h3>
+            <ul class="cabapua-info-lista">
+              <li><strong>Início do Recesso:</strong> 20 de dezembro de 2026</li>
+              <li><strong>Retorno Normal das Atividades:</strong> 04 de janeiro de 2027</li>
+              <li><strong>Unidades:</strong> CTM Cabapuã Brasil e Clínica Selene de Terapias</li>
+            </ul>
+            <p class="cabapua-descricao">
+              Informamos aos nossos alunos, pacientes e amigos que entraremos em recesso a partir do dia <strong>20/12/2026</strong>, retomando normalmente todas as aulas e atendimentos terapêuticos no dia <strong>04/01/2027</strong>. Agradecemos pela parceria ao longo deste ano. Boas festas e um excelente Ano Novo!
+            </p>
+            <a href="https://wa.me/5511965962262?text=Ol%C3%A1!%20Tenho%20uma%20d%C3%BAvida%20sobre%20o%20recesso%20de%20fim%20de%20ano%20do%20CTM%20Cabapu%C3%A3." target="_blank" rel="noopener noreferrer" class="cabapua-btn-evento btn-secundario">
+              Falar com a Secretaria
+            </a>
+          </div>
+        </article>
       </div>
     </div>
   </section>
