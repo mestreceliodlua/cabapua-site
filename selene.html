@@ -59,6 +59,123 @@
     .link-blog { display:inline-block; font-size:16px; font-weight:600; color:var(--accent-teal); transition:color var(--transition); }
     .link-blog:hover { color:var(--text-white); }
     @media (max-width:768px) { .selene-grid { grid-template-columns:1fr; gap:32px; } .selene-image { order:-1; } .grid-atendimentos { grid-template-columns:1fr; } .grid-combos { grid-template-columns:1fr; } }
+  
+    /* ===== COMBOS SELENE ===== */
+    .selene-combos-secao {
+      background-color: #0d0f18;
+      color: #ffffff;
+      padding: 56px 0;
+      font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    }
+    .selene-combos-container { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+    .selene-profissional-box {
+      background: linear-gradient(90deg, rgba(126, 34, 206, 0.18) 0%, rgba(212, 175, 55, 0.12) 100%);
+      border: 1px solid rgba(192, 132, 252, 0.35);
+      border-left: 4px solid #d4af37;
+      border-radius: 8px;
+      padding: 16px 20px;
+      margin-bottom: 36px;
+      text-align: center;
+      font-size: 0.98rem;
+      color: #f3e8ff;
+    }
+    .selene-profissional-box p { margin: 0; line-height: 1.5; }
+    .selene-combos-header { text-align: center; margin-bottom: 36px; }
+    .selene-combos-selo {
+      display: inline-block;
+      background-color: #6b21a8;
+      color: #f3e8ff;
+      border: 1px solid #d4af37;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 1.3px;
+      padding: 5px 12px;
+      border-radius: 4px;
+      margin-bottom: 12px;
+    }
+    .selene-combos-header h2 {
+      font-size: 1.9rem;
+      color: #facc15;
+      margin: 0 0 10px;
+      text-transform: uppercase;
+    }
+    .selene-combos-header p { color: #cbd5e1; font-size: 1rem; margin: 0; }
+    .selene-combos-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+      align-items: stretch;
+    }
+    .selene-combo-card {
+      position: relative;
+      background-color: #161926;
+      border: 1px solid rgba(168, 85, 247, 0.35);
+      border-radius: 10px;
+      padding: 30px 22px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.45);
+    }
+    .selene-combo-destaque {
+      border: 2px solid #d4af37;
+      background: linear-gradient(180deg, #1e1633 0%, #161926 100%);
+      box-shadow: 0 12px 30px rgba(212, 175, 55, 0.16);
+    }
+    .selene-combo-tag {
+      position: absolute;
+      top: -13px;
+      left: 50%;
+      transform: translateX(-50%);
+      background-color: #d4af37;
+      color: #0d0f18;
+      font-size: 0.74rem;
+      font-weight: 800;
+      letter-spacing: 0.8px;
+      padding: 4px 14px;
+      border-radius: 999px;
+    }
+    .selene-combo-sessoes {
+      display: inline-block;
+      background-color: rgba(147, 51, 234, 0.22);
+      color: #e9d5ff;
+      border: 1px solid rgba(192, 132, 252, 0.4);
+      font-size: 0.88rem;
+      font-weight: 700;
+      padding: 5px 16px;
+      border-radius: 999px;
+      margin: 0 auto 14px;
+    }
+    .selene-combo-card h3 {
+      font-size: 1.35rem;
+      color: #ffffff;
+      margin: 0 0 12px;
+      text-transform: uppercase;
+    }
+    .selene-combo-valor {
+      font-size: 2.1rem;
+      font-weight: 800;
+      color: #facc15;
+      margin: 0 0 4px;
+    }
+    .selene-combo-unitario { font-size: 0.92rem; color: #cbd5e1; margin: 0 0 16px; }
+    .selene-combo-desc { font-size: 0.94rem; line-height: 1.55; color: #e2e8f0; margin: 0; }
+    .selene-combos-acao { text-align: center; margin-top: 32px; }
+    .selene-btn-combo {
+      display: inline-block;
+      background: linear-gradient(135deg, #7e22ce 0%, #9333ea 100%);
+      border: 1px solid #d4af37;
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 1rem;
+      padding: 14px 28px;
+      border-radius: 8px;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .selene-btn-combo:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(147, 51, 234, 0.4); }
+
   </style>
   <link rel="stylesheet" href="https://sibforms.com/forms/end-form/build/sib-styles.css">
 </head>
@@ -169,35 +286,44 @@
         </div>
       </div>
 
-      <!-- SEÇÃO COMBOS PROMOCIONAIS -->
-      <div class="combos-box">
-        <h3 style="font-family:var(--font-heading);font-size:28px;color:var(--accent-gold);letter-spacing:1px;text-align:center;">✨ Combos Promocionais (Para mais de 2 sessões)</h3>
-        <div class="grid-combos">
-          <div class="combo-item">
-            <h4>Plano Equilíbrio</h4>
-            <span class="sessoes">02 Sessões</span>
-            <p class="valor-total">R$ 160,00</p>
-            <span class="por-sessao">(Apenas R$ 80,00 cada)</span>
+      <!-- IDENTIFICAÇÃO DO PROFISSIONAL + COMBOS PROMOCIONAIS - CLÍNICA SELENE -->
+      <div class="selene-combos-secao" aria-label="Combos Promocionais">
+        <div class="selene-combos-container">
+          <div class="selene-profissional-box">
+            <p><strong>Atendimento conduzido por Mestre Célio D’Lua (Roscelio Pereira Silva)</strong> — Psicanalista (CBPC), Terapeuta Holístico (IBRATH), Educador Físico e criador do método T.I.M.</p>
           </div>
-
-          <div class="combo-item popular">
-            <span class="tag-popular">Mais Vendido</span>
-            <h4>Plano Vitalidade</h4>
-            <span class="sessoes">04 Sessões</span>
-            <p class="valor-total">R$ 300,00</p>
-            <span class="por-sessao">(Apenas R$ 75,00 cada)</span>
+          <header class="selene-combos-header">
+            <span class="selene-combos-selo">CONDIÇÕES ESPECIAIS • PACOTES</span>
+            <h2>✨ Combos Promocionais (A partir de 2 Sessões)</h2>
+            <p>Planos com desconto progressivo sobre o valor avulso de R$ 100,00 para continuidade terapêutica e de mentoria.</p>
+          </header>
+          <div class="selene-combos-grid">
+            <article class="selene-combo-card">
+              <span class="selene-combo-sessoes">02 Sessões</span>
+              <h3>Plano Equilíbrio</h3>
+              <p class="selene-combo-valor">R$ 180,00</p>
+              <p class="selene-combo-unitario">(Apenas R$ 90,00 cada)</p>
+              <p class="selene-combo-desc">Indicado para iniciar o acompanhamento, aliviar tensões pontuais e alinhar objetivos iniciais.</p>
+            </article>
+            <article class="selene-combo-card selene-combo-destaque">
+              <span class="selene-combo-tag">MAIS VENDIDO</span>
+              <span class="selene-combo-sessoes">04 Sessões</span>
+              <h3>Plano Vitalidade</h3>
+              <p class="selene-combo-valor">R$ 340,00</p>
+              <p class="selene-combo-unitario">(Apenas R$ 85,00 cada)</p>
+              <p class="selene-combo-desc">Ideal para evolução contínua em terapias integrativas, saúde emocional ou mentoria prática.</p>
+            </article>
+            <article class="selene-combo-card">
+              <span class="selene-combo-sessoes">08 Sessões</span>
+              <h3>Plano Renovação</h3>
+              <p class="selene-combo-valor">R$ 640,00</p>
+              <p class="selene-combo-unitario">(Apenas R$ 80,00 cada)</p>
+              <p class="selene-combo-desc">Projetado para acompanhamento aprofundado, consistência de longo prazo e maior benefício por sessão.</p>
+            </article>
           </div>
-
-          <div class="combo-item">
-            <h4>Plano Renovação</h4>
-            <span class="sessoes">08 Sessões</span>
-            <p class="valor-total">R$ 560,00</p>
-            <span class="por-sessao">(Apenas R$ 70,00 cada)</span>
+          <div class="selene-combos-acao">
+            <a href="https://wa.me/5511915909002?text=Ol%C3%A1!%20Gostaria%20de%20garantir%20um%20Combo%20Promocional%20na%20Cl%C3%ADnica%20Selene%20de%20Terapias." target="_blank" rel="noopener noreferrer" class="selene-btn-combo">Garantir Desconto do Combo no WhatsApp</a>
           </div>
-        </div>
-
-        <div style="text-align:center;margin-top:28px;">
-          <a href="https://wa.me/5511915909002?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20inicial%20na%20Cl%C3%ADnica%20Selene." target="_blank" rel="noopener noreferrer" class="btn-whatsapp-agendar-selene">Garantir Desconto do Combo no WhatsApp</a>
         </div>
       </div>
 
