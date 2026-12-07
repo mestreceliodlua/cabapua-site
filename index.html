@@ -429,76 +429,24 @@
       flex-wrap: wrap;
     }
 
-    /* ===== HERO MEDIA (foto + video lado a lado) ===== */
+    /* ===== HERO (conteúdo único, sem mídia lateral) ===== */
     .hero-grid {
       display: grid;
-      grid-template-columns: 1fr 1.15fr;
+      grid-template-columns: 1fr;
       gap: 40px;
       align-items: center;
       position: relative;
       z-index: 1;
-      text-align: left;
+      text-align: center;
+      max-width: 980px;
+      margin: 0 auto;
     }
-    .hero-content { text-align: left; }
-    .hero-content .hero-logo { margin-left: 0; }
-    .hero-content .hero-subtitle { margin-left: 0; margin-right: 0; max-width: 540px; }
-    .hero-content .trust-badges { justify-content: flex-start; }
-    .hero-content .hero-bridge { margin-left: 0; margin-right: 0; text-align: left; }
-    .hero-content .hero-cta { justify-content: flex-start; }
-    .cabapua-hero-midia {
-      display: grid;
-      grid-template-columns: 1.35fr 0.65fr;
-      gap: 16px;
-      align-items: stretch;
-    }
-    .cabapua-midia-card {
-      margin: 0;
-      border-radius: 10px;
-      overflow: hidden;
-      border: 1px solid #1e3a8a;
-      border-top: 4px solid #c8102e;
-      background-color: #0d1320;
-      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.55);
-    }
-    .cabapua-midia-card img,
-    .cabapua-midia-card video {
-      width: 100%;
-      height: 380px;
-      object-fit: cover;
-      object-position: center top;
-      display: block;
-    }
-    @media (max-width: 900px) {
-      .hero-grid {
-        grid-template-columns: 1fr;
-        text-align: center;
-      }
-      .hero-content { text-align: center; }
-      .hero-content .hero-logo { margin-left: auto; margin-right: auto; }
-      .hero-content .hero-subtitle { margin-left: auto; margin-right: auto; }
-      .hero-content .trust-badges { justify-content: center; }
-      .hero-content .hero-bridge { text-align: center; }
-      .hero-content .hero-cta { justify-content: center; }
-      .cabapua-hero-midia {
-        grid-template-columns: 1.25fr 0.75fr;
-        max-width: 600px;
-        margin: 0 auto;
-      }
-      .cabapua-midia-card img,
-      .cabapua-midia-card video {
-        height: 300px;
-      }
-    }
-    @media (max-width: 600px) {
-      .cabapua-hero-midia {
-        grid-template-columns: 1fr;
-        max-width: 400px;
-      }
-      .cabapua-midia-card img,
-      .cabapua-midia-card video {
-        height: 320px;
-      }
-    }
+    .hero-content { text-align: center; }
+    .hero-content .hero-logo { margin-left: auto; margin-right: auto; }
+    .hero-content .hero-subtitle { margin-left: auto; margin-right: auto; max-width: 720px; }
+    .hero-content .trust-badges { justify-content: center; }
+    .hero-content .hero-bridge { margin-left: auto; margin-right: auto; text-align: center; }
+    .hero-content .hero-cta { justify-content: center; }
 
     .scroll-indicator {
       position: absolute;
@@ -1417,14 +1365,6 @@
           <a href="#cabapua" class="btn btn-primary"><i class="fas fa-dumbbell"></i> Sou Aluno TotalPass / Wellhub — Ver Horários</a>
           <a href="#selene" class="btn btn-outline"><i class="fas fa-brain"></i> Clínica Selene — Agendar Avaliação Terapêutica</a>
         </div>
-      </div>
-      <div class="cabapua-hero-midia">
-        <figure class="cabapua-midia-card">
-          <img src="img/perfil-principal.jpeg" alt="Retrato profissional Mestre Célio D'Lua" />
-        </figure>
-        <figure class="cabapua-midia-card">
-          <video src="img/animacao-perfil.mp4" autoplay loop muted playsinline aria-label="Vídeo curto do Mestre Célio D'Lua"></video>
-        </figure>
       </div>
     </div>
     <div class="scroll-indicator">
