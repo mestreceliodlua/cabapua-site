@@ -536,6 +536,9 @@ section { padding: 80px 0; position: relative; }
 .aniversariantes-section { background: var(--bg-primary); }
 .aniversariantes-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
 .aniversariantes-placeholder { grid-column: 1 / -1; text-align: center; padding: 60px 20px; color: var(--text-muted); font-size: 1rem; }
+.aniv-divisor-mes { grid-column: 1 / -1; display: flex; align-items: center; gap: 14px; margin: 10px 0 0; font-family: var(--font-heading); font-size: 15px; letter-spacing: 2px; text-transform: uppercase; color: var(--accent-gold); }
+.aniv-divisor-mes::before { content: ''; width: 26px; height: 2px; background: var(--accent-gold); border-radius: 2px; }
+.aniv-divisor-mes::after { content: ''; flex: 1; height: 1px; background: linear-gradient(90deg, rgba(234,179,8,0.45), transparent); }
 .aniversariante-card { background: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: var(--radius); padding: 24px; text-align: center; transition: all var(--transition); display: flex; flex-direction: column; align-items: center; }
 .aniversariante-card:hover { border-color: rgba(234,179,8,0.3); transform: translateY(-4px); box-shadow: 0 8px 24px rgba(0,0,0,0.3); }
 .aniversariante-foto-wrap { position: relative; margin-bottom: 16px; }

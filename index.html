@@ -1910,12 +1910,18 @@
             var alunos = parseCSV(texto);
             var hoje = new Date();
             var mesAtual = hoje.getMonth() + 1;
-            var mesAtualStr = (mesAtual < 10 ? '0' : '') + mesAtual;
-            // Destaque para dezembro
+
+            // Em dezembro a homenagem reúne o mês atual e o mês seguinte (janeiro)
+            var mesesAlvo = [mesAtual];
+            if (mesAtual === 12) {
+              mesesAlvo.push(1);
+            }
+
             var tituloEl = document.getElementById('aniversariantes-titulo');
             if (tituloEl && mesAtual === 12) {
-              tituloEl.innerHTML = '🎄 Aniversariantes de Dezembro 🎉';
+              tituloEl.innerHTML = '🎄 Aniversariantes de Dezembro e Janeiro 🎉';
             }
+
             var doMes = [];
 
             alunos.forEach(function(a, idx) {
@@ -1923,23 +1929,38 @@
               // Aceita DD/MM ou DD/MM/AAAA sem depender de new Date() (evita falhas no Safari/Firefox)
               var m = String(a.DataNascimento).trim().match(/^(\d{2})\/(\d{2})(\/\d{2,4})?$/);
               if (!m) return;
-              if (m[2] === mesAtualStr) {
-                var dia = parseInt(m[1], 10);
-                doMes.push({
-                  nome: a.Nome,
-                  modalidade: a.Modalidade || '',
-                  ID_Foto_Drive: a.ID_Foto_Drive || '',
-                  dia: dia,
-                  mensagem: a.Mensagem || MENSAGENS_PADRAO[idx % MENSAGENS_PADRAO.length]
-                });
-              }
+              var mesNum = parseInt(m[2], 10);
+              var posicaoMes = mesesAlvo.indexOf(mesNum);
+              if (posicaoMes === -1) return;
+              doMes.push({
+                nome: a.Nome,
+                modalidade: a.Modalidade || '',
+                ID_Foto_Drive: a.ID_Foto_Drive || '',
+                dia: parseInt(m[1], 10),
+                mes: mesNum,
+                ordemMes: posicaoMes,
+                mensagem: a.Mensagem || MENSAGENS_PADRAO[idx % MENSAGENS_PADRAO.length]
+              });
             });
 
-            doMes.sort(function(x, y) { return x.dia - y.dia; });
+            doMes.sort(function(x, y) {
+              if (x.ordemMes !== y.ordemMes) return x.ordemMes - y.ordemMes;
+              return x.dia - y.dia;
+            });
 
             if (doMes.length > 0) {
               grid.innerHTML = '';
+              var mesRenderizado = null;
               doMes.forEach(function(aluno) {
+                if (aluno.mes !== mesRenderizado) {
+                  mesRenderizado = aluno.mes;
+                  if (mesesAlvo.length > 1) {
+                    var divisor = document.createElement('div');
+                    divisor.className = 'aniv-divisor-mes';
+                    divisor.textContent = 'Aniversariantes de ' + MESES[aluno.mes - 1];
+                    grid.appendChild(divisor);
+                  }
+                }
                 var card = document.createElement('div');
                 card.className = 'aniversariante-card reveal';
 
