@@ -2051,5 +2051,39 @@
     })();
   </script>
   <script defer src="https://sibforms.com/forms/end-form/build/main.js"></script>
+  <!-- CONTADOR DE VISITAS (visitorbadge.io) -->
+  <div class="contador-visitas" role="note" aria-label="Contador de visitas desta página">
+    <img
+      src="https://api.visitorbadge.io/api/visitors?path=cabapua.com.br%2Findex&amp;label=Visitas&amp;labelColor=%23111827&amp;countColor=%23e8b308&amp;style=flat"
+      alt="Número de visitas desta página"
+      title="Visitas nesta página"
+      width="98" height="20" loading="eager" referrerpolicy="no-referrer"
+      style="display:block;height:20px;width:auto;border-radius:4px;" />
+  </div>
+
+  <style>
+    /* ===== CONTADOR DE VISITAS ===== */
+    .contador-visitas {
+      position: fixed;
+      top: 76px;
+      right: 12px;
+      z-index: 950;
+      padding: 3px 6px;
+      border-radius: 6px;
+      background: rgba(9, 12, 20, 0.86);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.45);
+      backdrop-filter: blur(6px);
+      pointer-events: none;
+    }
+    @media (max-width: 600px) {
+      .contador-visitas {
+        top: 72px;
+        right: 8px;
+        padding: 2px 4px;
+      }
+      .contador-visitas img { height: 17px !important; }
+    }
+  </style>
 </body>
 </html>
