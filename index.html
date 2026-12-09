@@ -1311,6 +1311,49 @@
     }
     .cabapua-faq-btn:hover { background-color: #a30c24; }
 
+    /* ===== OUÇA NOSSOS CANTOS (SOUNDCLOUD) ===== */
+    .soundcloud-section {
+      padding: 64px 24px;
+      background: var(--bg-secondary);
+      border-top: 1px solid var(--border-subtle);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+    .soundcloud-container {
+      max-width: 960px;
+      margin: 0 auto;
+    }
+    .soundcloud-title {
+      font-family: var(--font-heading);
+      font-size: clamp(26px, 3.4vw, 34px);
+      color: var(--text-white);
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin: 0 0 6px;
+    }
+    .soundcloud-subtitle {
+      margin: 0 0 24px;
+      color: var(--text-muted);
+      font-size: 15px;
+    }
+    .soundcloud-embed-wrapper {
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid var(--border-subtle);
+      border-top: 4px solid #ff5500;
+      background: #0d1320;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45);
+    }
+    .soundcloud-embed-wrapper iframe {
+      display: block;
+      width: 100%;
+      height: 300px;
+      border: 0;
+    }
+    @media (max-width: 600px) {
+      .soundcloud-section { padding: 48px 16px; }
+      .soundcloud-title { letter-spacing: 1px; }
+    }
+
   </style>
   <link rel="stylesheet" href="https://sibforms.com/forms/end-form/build/sib-styles.css">
 </head>
@@ -1468,6 +1511,27 @@
         <a href="https://wa.me/5511965962262?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20aula%20de%20apresenta%C3%A7%C3%A3o%20no%20C.T.M.%20Cabapu%C3%A3%20para%20conhecer%20a%20metodologia." target="_blank" rel="noopener noreferrer" class="btn-whatsapp-agendar" style="margin-top: 12px;">
           Agendar Aula de Apresentação via WhatsApp
         </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ OUÇA NOSSOS CANTOS (SOUNDCLOUD) ============ -->
+  <section class="soundcloud-section" id="soundcloud" aria-label="Player de áudio SoundCloud">
+    <div class="soundcloud-container">
+      <h2 class="soundcloud-title">Ouça Nossos Cantos</h2>
+      <p class="soundcloud-subtitle">Toques, ladainhas e corridos gravados pelo grupo</p>
+
+      <div class="soundcloud-embed-wrapper">
+        <iframe
+          title="Player SoundCloud - Cabapuã Capoeira"
+          width="100%"
+          height="300"
+          scrolling="no"
+          frameborder="no"
+          allow="autoplay"
+          loading="lazy"
+          src="https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/cabapua-capoeira&color=%23ff5500&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false&visual=false">
+        </iframe>
       </div>
     </div>
   </section>
